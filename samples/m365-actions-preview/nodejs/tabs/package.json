@@ -16,7 +16,7 @@
     "react-router-dom": "^6.8.0",
     "react-scripts": "^5.0.1",
     "typestyle": "^2.1.0",
-    "uuid": "^9.0.0"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "env-cmd": "^10.1.0"
