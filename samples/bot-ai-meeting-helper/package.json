@@ -32,7 +32,7 @@
         "adaptivecards": "^3.0.4",
         "applicationinsights": "^3.2.1",
         "azure-storage": "^2.10.7",
-        "botbuilder": "^4.22.2",
+        "botbuilder": "^4.23.3",
         "botframework-connector": "^4.22.2",
         "dotenv": "^16.4.5",
         "express": "^4.19.2",
