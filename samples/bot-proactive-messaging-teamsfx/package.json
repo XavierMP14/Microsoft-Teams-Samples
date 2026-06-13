@@ -17,7 +17,7 @@
     },
     "devDependencies": {
         "@microsoft/teamsfx-cli": "0.*",
-        "esbuild": "^0.18.1"
+        "esbuild": "^0.28.1"
     },
     "license": "MIT"
 }
