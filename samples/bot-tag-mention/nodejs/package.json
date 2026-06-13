@@ -20,14 +20,14 @@
     },
     "dependencies": {
         "@microsoft/microsoft-graph-client": "^3.0.4",
-        "botbuilder": "^4.19.2",
-        "botbuilder-dialogs": "^4.19.2",
+        "botbuilder": "^4.23.3",
+        "botbuilder-dialogs": "^4.23.3",
         "dotenv": "^8.6.0",
         "isomorphic-fetch": "^3.0.0",
         "restify": "^10.0.0"
     },
     "devDependencies": {
-        "esbuild": "^0.18.1",
+        "esbuild": "^0.28.1",
         "eslint": "^7.32.0",
         "eslint-config-standard": "^14.1.1",
         "eslint-plugin-import": "^2.26.0",
