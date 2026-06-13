@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "@microsoft/microsoft-graph-client": "^3.0.4",
-    "axios": "^0.21.0",
+    "axios": "^1.17.0",
     "botbuilder": "^4.22.1",
     "botbuilder-dialogs": "^4.22.1",
     "dotenv": "^8.2.0",
@@ -35,6 +35,6 @@
     "eslint-plugin-promise": "^4.2.1",
     "eslint-plugin-standard": "^4.0.1",
     "nodemon": "~2.0.4",
-    "esbuild": "^0.18.1"
+    "esbuild": "^0.28.1"
   }
 }
