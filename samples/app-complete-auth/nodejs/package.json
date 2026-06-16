@@ -42,6 +42,6 @@
     "eslint-plugin-promise": "^4.3.1",
     "eslint-plugin-standard": "^4.0.1",
     "nodemon": "^2.0.15",
-    "esbuild": "^0.18.1"
+    "esbuild": "^0.28.1"
   }
 }
