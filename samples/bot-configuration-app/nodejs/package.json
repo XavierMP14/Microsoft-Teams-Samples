@@ -30,6 +30,6 @@
   "devDependencies": {
     "nodemon": "~2.0.4",
     "env-cmd": "^10.1.0",
-    "esbuild": "^0.18.1"
+    "esbuild": "^0.28.1"
   }
 }
