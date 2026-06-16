@@ -16,6 +16,6 @@
     "express": "^4.17.1",
     "jwt-decode": "^2.2.0",
     "node-fetch": "^2.6.0",
-    "esbuild": "^0.18.1"
+    "esbuild": "^0.28.1"
   }
 }
