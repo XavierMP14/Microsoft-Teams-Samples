@@ -30,7 +30,7 @@
         "@microsoft/microsoft-graph-client": "^3.0.7",
         "@microsoft/teams-ai": "^1.1.0",
         "adaptivecards": "^3.0.4",
-        "applicationinsights": "^3.2.1",
+        "applicationinsights": "^3.15.0",
         "azure-storage": "^2.10.7",
         "botbuilder": "^4.22.2",
         "botframework-connector": "^4.22.2",
