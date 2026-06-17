@@ -21,7 +21,7 @@
     "cors": "^2.8.5",
     "dotenv": "^8.2.0",
     "ejs": "^3.1.6",
-    "esbuild": "^0.18.1",
+    "esbuild": "^0.28.1",
     "express": "^4.17.1",
     "isomorphic-fetch": "^3.0.0",
     "node-fetch": "^2.6.1",
