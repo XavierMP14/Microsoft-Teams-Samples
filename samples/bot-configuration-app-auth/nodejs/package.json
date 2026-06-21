@@ -20,7 +20,7 @@
     "build": "node build.js"
   },
   "dependencies": {
-    "botbuilder": "~4.22.1",
+    "botbuilder": "~4.22.3",
     "botbuilder-dialogs": "^4.22.1",
     "cors": "^2.8.5",
     "dotenv": "^8.2.0",
