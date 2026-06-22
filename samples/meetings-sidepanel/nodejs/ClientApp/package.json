@@ -17,7 +17,7 @@
     "cors": "^2.8.5",
     "fluid-framework": "~0.59.0",
     "has-cors": "^1.1.0",
-    "http-proxy-middleware": "^2.0.6",
+    "http-proxy-middleware": "^3.0.7",
     "lodash": "^4.17.21",
     "msteams-ui-components-react": "^0.8.4",
     "react": "^16.14.0",
